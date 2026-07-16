@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+<title>bolly — Knock Out Flakes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section class="hero">
+
+  <!-- background gradient orb -->
+  <div class="orb" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="logo">bolly</div>
+
+    <nav class="nav-pill" aria-label="Primary">
+      <a href="#shop">Shop <span class="chev">+</span></a>
+      <a href="#about">About</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#cart" class="cart" aria-label="Cart, 0 items">
+      <span>Cart</span>
+      <span class="cart-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 6H21L19 15H8L6 6ZM6 6L5 3H2" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="9" cy="19" r="1.5" fill="#1a1a1a"/>
+          <circle cx="18" cy="19" r="1.5" fill="#1a1a1a"/>
+        </svg>
+      </span>
+    </a>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <div class="hero-grid">
+
+    <div class="copy-left">
+      <div class="eyebrow">
+        <span class="eyebrow-label">FROM ROOT</span>
+        <span class="eyebrow-pill">TO SHINE</span>
+      </div>
+      <h1 class="headline">KNOCK<br>OUT<br>FLAKES</h1>
+    </div>
+
+    <div class="stage" id="stage">
+      <canvas id="bottle-canvas"></canvas>
+      <p class="drag-hint" id="dragHint">drag to rotate</p>
+    </div>
+
+    <div class="copy-right">
+      <p class="tagline">Journey in to the <em>wonderful</em> world of shampoo</p>
+      <a href="#explore" class="explore-btn">
+        <span>EXPLORE MORE</span>
+        <span class="explore-circle">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 17L17 7M17 7H9M17 7V15" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
