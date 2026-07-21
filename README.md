@@ -6,6 +6,9 @@ A recreation of the **bolly "Knock Out Flakes"** landing page, built with an int
 
 ## live link https://bolly-3d-landing-page.vercel.app/
 
+## image <img width="1915" height="925" alt="image" src="https://github.com/user-attachments/assets/6d30ac48-bc40-4689-8eaf-297af14e9d4e" />
+
+
 
 **Screen recording:** https://drive.google.com/file/d/1HJKqaIUGk8FHjeqVpnL5gwVEQpeQ2Qom/view?usp=drive_link
 ---
