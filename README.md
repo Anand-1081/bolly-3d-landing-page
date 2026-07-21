@@ -4,6 +4,9 @@ A recreation of the **bolly "Knock Out Flakes"** landing page, built with an int
 3D shampoo bottle that rotates on drag (desktop) and swipe/touch (mobile).
 
 
+## live link https://bolly-3d-landing-page.vercel.app/
+
+
 **Screen recording:** https://drive.google.com/file/d/1HJKqaIUGk8FHjeqVpnL5gwVEQpeQ2Qom/view?usp=drive_link
 ---
 
